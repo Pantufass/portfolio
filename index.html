@@ -21,10 +21,9 @@
             </div>
             <ul class="nav-menu">
                 <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#games">Games</a></li>
+                <li><a href="#work-in-progress">Work in Progress</a></li>
                 <li><a href="#prototypes">Prototypes</a></li>
                 <li><a href="#gamejams">Game Jams</a></li>
-                <li><a href="#work-in-progress">Work in Progress</a></li>
                 <li><a href="#boardgames">Board Games</a></li>
                 <li><a href="#thesis">Thesis</a></li>
                 <li><a href="#about">About</a></li>
@@ -53,64 +52,67 @@
     </div>
 </section>
 
-    <!-- Game Development Section -->
-    <section id="games" class="games">
-        <div class="container">
-            <h2 class="section-title">Game Development</h2>
-            
-            <div class="projects-grid">
-                <!-- Traffic Hell -->
-                <div class="project-card" data-category="unity">
-                    <div class="project-media" onclick="openYouTubePopup('rITiwZp_CIw', 'Traffic Hell')">
-                        <img 
-                            src="https://img.youtube.com/vi/rITiwZp_CIw/maxresdefault.jpg" 
-                            alt="Traffic Hell Thumbnail"
-                        >
-                        <div class="project-play-btn">
-                            <i class="fas fa-play"></i>
-                        </div>
+    <!-- Work in Progress Section -->
+<section id="work-in-progress" class="work-in-progress">
+    <div class="container">
+        <h2 class="section-title">Work in Progress</h2>
+        <p class="section-subtitle">Passion projects I'm currently developing</p>
+        
+        <div class="wip-grid">
+            <!-- WIP Card 1 - Game Design Document -->
+            <div class="wip-card">
+                <div class="wip-content">
+                    <h3>Text Corp</h3>
+                    <p class="wip-description">
+A narrative-driven uncanny game set on an office space. Players are tasked to write words every so often in order to
+continue employed (and not lose). By faster and efficient typing the player then has space to explore the bizzare area 
+and experience the story.
+                    <div class="wip-details">   
+                        <span><i class="fas fa-tag"></i> Narrative, Puzzle</span>
                     </div>
-                    <div class="project-info">
-                        <h3>Traffic Hell</h3>
-                        <p>
-An arcadelike racing game with a very steep skill floor and ceiling (soulslike mentality). The player enters levels where the objective is getting to work but the world is in chaos 
-so they have to dodge all the problems in the way (like zombies?). This is a simple but funny game that was a blast to make.
-                        </p>
-                        <div class="project-tags">
-                            <span>Unity</span>
-                            <span>C#</span>
-                            <span>Arcade</span>
-                        </div>
-                    </div>
+                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vSyzMMYta9v8gfE7-k_IRzCF7PK3YD5qsEtArebSbbsjv9L2GH_xrDat5Z_QKtPYLRBNmv-SMgFSswP/pub?embedded=true', 'Text Corp'); return false;" class="wip-link">
+                        <i class="fas fa-eye"></i> Preview GDD
+                    </a>
                 </div>
-                
-                <!-- Inkquest -->
-                <div class="project-card" data-category="unity">
-                    <div class="project-media" onclick="openYouTubePopup('ohr93Ad2KnM', 'Inkquest')">
-                        <img 
-                            src="https://img.youtube.com/vi/ohr93Ad2KnM/maxresdefault.jpg" 
-                            alt="Inkquest Thumbnail"
-                        >
-                        <div class="project-play-btn">
-                            <i class="fas fa-play"></i>
-                        </div>
+            </div>
+            
+            <!-- WIP Card 2 - Game Design Document -->
+            <div class="wip-card">
+                <div class="wip-content">
+                    <h3>Dungeon Manager</h3>
+                    <p class="wip-description">
+A browser/mobile game where the player takes a management role in a fantasy scenario. They control parties of adventurers, 
+their equipment and strategies, to later watch how the parties (controlled by AI) performed in their missions.
+                    </p>
+                    <div class="wip-details">
+                        <span><i class="fas fa-tag"></i> Management, Fantasy, Mobile</span>
                     </div>
-                    <div class="project-info">
-                        <h3>Inkquest</h3>
-                        <p>
-A roguelite action mobile game where players need to progress by defeating monsters, however the only method is by drawing and casting spells.
-This drawing mechanic is brought by finger movements on the screen, effectively hindering the movement making the gameplay tactical.
-                        </p>
-                        <div class="project-tags">
-                            <span>Unity</span>
-                            <span>C#</span>
-                            <span>Roguelite</span>
-                        </div>
+                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vSJJZVqtuF0itc8dAEoH0PqQ2B5aSlZyaxZyqQbypRRMzHbyulf8-M4_BfiZRMdrZa1gwowdeer_cAn/pub?embedded=true', 'Dungeon Manager'); return false;" class="wip-link">
+                        <i class="fas fa-eye"></i> Preview GDD
+                    </a>
+                </div>
+            </div>
+            
+            <!-- WIP Card 3 - Game Design Document -->
+            <div class="wip-card">
+                <div class="wip-content">
+                    <h3>Veldonix</h3>
+                    <p class="wip-description">
+A RPG creature collection game with a focus on two important aspects: competitive battles and evolution progress. The player needs 
+to seek ways to evolve their creatures instead of happening organically, and they have a high degree of customization with forking
+evolution paths and mastering actions.
+                    </p>
+                    <div class="wip-details">
+                        <span><i class="fas fa-tag"></i> Creature collection, Turn based, RPG</span>
                     </div>
+                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vTEmyO--HBQ8bK0yCYGunjvQgBl1h2P93TrRbm0GdAl1oJY1Lhgwt8DUhLwuiDSpWRgULMdt3tZpt9x/pub?embedded=true', 'Veldonix'); return false;" class="wip-link">
+                        <i class="fas fa-eye"></i> Preview GDD
+                    </a>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Game Prototypes Section - Vertical Layout -->
 <section id="prototypes" class="prototypes">
@@ -118,7 +120,53 @@ This drawing mechanic is brought by finger movements on the screen, effectively 
         <h2 class="section-title">Game Prototypes</h2>
         
         <div class="prototypes-vertical">
-            <!-- Prototype 1 - Game Engine -->
+            <!-- Prototype 1 - Traffic Hell -->
+            <div class="prototype-card">
+                <div class="prototype-media" onclick="openYouTubePopup('rITiwZp_CIw', 'Traffic Hell')">
+                    <img 
+                        src="https://img.youtube.com/vi/rITiwZp_CIw/maxresdefault.jpg" 
+                        alt="Traffic Hell Thumbnail"
+                    >
+                    <div class="prototype-play-btn">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="prototype-content">
+                    <h3>Traffic Hell</h3>
+                    <p>
+An arcadelike racing game with a very steep skill floor and ceiling (soulslike mentality). The player enters levels where the objective is getting to work but the world is in chaos 
+so they have to dodge all the problems in the way (like zombies?). This is a simple but funny game that was a blast to make.
+                    </p>
+                    <div class="prototype-meta">
+                        <span><i class="fas fa-code"></i> Unity / C# · Arcade</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Prototype 2 - Inkquest -->
+            <div class="prototype-card">
+                <div class="prototype-media" onclick="openYouTubePopup('ohr93Ad2KnM', 'Inkquest')">
+                    <img 
+                        src="https://img.youtube.com/vi/ohr93Ad2KnM/maxresdefault.jpg" 
+                        alt="Inkquest Thumbnail"
+                    >
+                    <div class="prototype-play-btn">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="prototype-content">
+                    <h3>Inkquest</h3>
+                    <p>
+A roguelite action mobile game where players need to progress by defeating monsters, however the only method is by drawing and casting spells.
+This drawing mechanic is brought by finger movements on the screen, effectively hindering the movement making the gameplay tactical.
+                    </p>
+                    <div class="prototype-meta">
+                        <span><i class="fas fa-code"></i> Unity / C# · Roguelite</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Prototype 3 - Game Engine -->
             <div class="prototype-card">
                 <div class="prototype-media" onclick="openYouTubePopup('avyn7tMh9iI', 'Computer Graphics Game Engine')">
                     <img 
@@ -146,7 +194,7 @@ The video showcase is a group project where me and my colleagues worked on sever
                 </div>
             </div>
             
-            <!-- Prototype 2 - VR Game -->
+            <!-- Prototype 4 - VR Game -->
             <div class="prototype-card">
                 <div class="prototype-media" onclick="openYouTubePopup('fuu2lUb7cag', 'VR Game Prototype')">
                     <img 
@@ -185,6 +233,35 @@ This application functions as a puzzle-like game where two users, one in a VR he
 
             <div class="timeline-item">
                 <div class="timeline-date">2026</div>
+                <div class="timeline-card reverse">
+                    <div class="timeline-image">
+                        <img src="images/gamejams/jumpy-yumpy.jpg" alt="Jumpy Yumpy">
+                        <div class="image-overlay">
+                            <span>Game Jam Plus 2026</span>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Game Jam Plus 2026</h3>
+                        <p class="timeline-title">Jumpy Yumpy</p>
+                        <p>This game was a fun 2 player co-op platformer developed in Godot, where one of the platers
+                            controls a frog character and one controls a bird character.
+                            The objective is to reach as far as possible in a procedurally generated level, 
+                            players need to work together to progress, the bird can only hop on creatures and glide, 
+                            while the frog jumps. It was evry fun to develop and playtest, the controls were wacky but intuitive
+                            and most of the challenge by combining the movement of the two characters together.
+                             </p>
+                        <div class="timeline-tags">
+                            <span>2D Platformer</span>
+                            <span>Co-op multiplayer</span>
+                            <span>Solo Programmer and Designer</span>
+                            <span>Godot</span>
+                        </div>
+                        <a href="#" target="_blank" class="timeline-link">Check Game<i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
                 <div class="timeline-card">
                     <div class="timeline-content">
                         <h3>April Fools Game Jam</h3>
@@ -275,68 +352,6 @@ This application functions as a puzzle-like game where two users, one in a VR he
                             <span>Global Game Jam 2020 - Winner</span>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-    <!-- Work in Progress Section -->
-<section id="work-in-progress" class="work-in-progress">
-    <div class="container">
-        <h2 class="section-title">Work in Progress</h2>
-        <p class="section-subtitle">Passion projects I'm currently developing</p>
-        
-        <div class="wip-grid">
-            <!-- WIP Card 1 - Game Design Document -->
-            <div class="wip-card">
-                <div class="wip-content">
-                    <h3>Text Corp</h3>
-                    <p class="wip-description">
-A narrative-driven uncanny game set on an office space. Players are tasked to write words every so often in order to
-continue employed (and not lose). By faster and efficient typing the player then has space to explore the bizzare area 
-and experience the story.
-                    <div class="wip-details">   
-                        <span><i class="fas fa-tag"></i> Narrative, Puzzle</span>
-                    </div>
-                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vSyzMMYta9v8gfE7-k_IRzCF7PK3YD5qsEtArebSbbsjv9L2GH_xrDat5Z_QKtPYLRBNmv-SMgFSswP/pub?embedded=true', 'Text Corp'); return false;" class="wip-link">
-                        <i class="fas fa-eye"></i> Preview GDD
-                    </a>
-                </div>
-            </div>
-            
-            <!-- WIP Card 2 - Game Design Document -->
-            <div class="wip-card">
-                <div class="wip-content">
-                    <h3>Dungeon Manager</h3>
-                    <p class="wip-description">
-A browser/mobile game where the player takes a management role in a fantasy scenario. They control parties of adventurers, 
-their equipment and strategies, to later watch how the parties (controlled by AI) performed in their missions.
-                    </p>
-                    <div class="wip-details">
-                        <span><i class="fas fa-tag"></i> Management, Fantasy, Mobile</span>
-                    </div>
-                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vSJJZVqtuF0itc8dAEoH0PqQ2B5aSlZyaxZyqQbypRRMzHbyulf8-M4_BfiZRMdrZa1gwowdeer_cAn/pub?embedded=true', 'Dungeon Manager'); return false;" class="wip-link">
-                        <i class="fas fa-eye"></i> Preview GDD
-                    </a>
-                </div>
-            </div>
-            
-            <!-- WIP Card 3 - Game Design Document -->
-            <div class="wip-card">
-                <div class="wip-content">
-                    <h3>Veldonix</h3>
-                    <p class="wip-description">
-A RPG creature collection game with a focus on two important aspects: competitive battles and evolution progress. The player needs 
-to seek ways to evolve their creatures instead of happening organically, and they have a high degree of customization with forking
-evolution paths and mastering actions.
-                    </p>
-                    <div class="wip-details">
-                        <span><i class="fas fa-tag"></i> Creature collection, Turn based, RPG</span>
-                    </div>
-                    <a href="#" onclick="openGDDPopup('https://docs.google.com/document/d/e/2PACX-1vTEmyO--HBQ8bK0yCYGunjvQgBl1h2P93TrRbm0GdAl1oJY1Lhgwt8DUhLwuiDSpWRgULMdt3tZpt9x/pub?embedded=true', 'Veldonix'); return false;" class="wip-link">
-                        <i class="fas fa-eye"></i> Preview GDD
-                    </a>
                 </div>
             </div>
         </div>

@@ -516,18 +516,28 @@ function closeGallery() {
     document.body.style.overflow = 'auto';
 }
 
-document.querySelectorAll('.timeline-image').forEach(container => {
-    const ownImg = container.querySelector('img');
-    if (!ownImg) return;
+// Also used by any <div class="prototype-media" data-gallery="..."> (e.g. Work in Progress)
+// with an <img> or <video> cover inside.
+document.querySelectorAll('.timeline-image, .prototype-media[data-gallery]').forEach(container => {
+    const cover = container.querySelector('img, video');
+    if (!cover) return;
     container.classList.add('has-gallery');
+    const items = (container.dataset.gallery || '').split(',').map(s => s.trim()).filter(Boolean);
+    if (container.classList.contains('prototype-media') && items.length > 1) {
+        const badge = document.createElement('span');
+        badge.className = 'media-count';
+        badge.innerHTML = '<i class="fas fa-images"></i> ' + items.length;
+        container.appendChild(badge);
+    }
     container.addEventListener('click', () => {
+        const coverSrc = cover.getAttribute('src');
         const list = container.dataset.gallery
             ? container.dataset.gallery.split(',').map(s => s.trim()).filter(Boolean)
-            : [ownImg.getAttribute('src')];
-        const start = Math.max(0, list.indexOf(ownImg.getAttribute('src')));
-        const card = container.closest('.timeline-card');
-        const titleEl = card && card.querySelector('.timeline-title');
-        openGallery(list, start, titleEl ? titleEl.textContent.trim() : ownImg.alt);
+            : [coverSrc];
+        const start = Math.max(0, list.indexOf(coverSrc));
+        const card = container.closest('.timeline-card, .prototype-card');
+        const titleEl = card && card.querySelector('.timeline-title, h3');
+        openGallery(list, start, titleEl ? titleEl.textContent.trim() : (cover.alt || 'Gallery'));
     });
 });
 

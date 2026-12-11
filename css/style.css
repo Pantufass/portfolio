@@ -624,6 +624,12 @@ h1, h2, h3, h4, h5, h6 {
     border-bottom-color: var(--secondary-color);
 }
 
+.wip-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
 /* Board Games Section */
 .boardgames {
     padding: 100px 0;

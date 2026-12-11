@@ -260,7 +260,7 @@ This application functions as a puzzle-like game where two users, one in a VR he
 
             <div class="timeline-item">
                 <div class="timeline-card reverse">
-                    <div class="timeline-image">
+                    <div class="timeline-image" data-gallery="images/gamejams/jumpy-yumpy.jpg, images/gamejams/jumpy-video.mp4, images/gamejams/jumpy-video2.mp4">
                         <img src="images/gamejams/jumpy-yumpy.jpg" alt="Jumpy Yumpy">
                         <div class="image-overlay">
                             <span>Game Jam Plus 2026</span>
@@ -330,11 +330,10 @@ This application functions as a puzzle-like game where two users, one in a VR he
                 </div>
             </div>
             
-            <!-- Timeline Item 2 - Card Right, Image Left -->
             <div class="timeline-item">
                 <div class="timeline-date">2025</div>
                 <div class="timeline-card reverse">
-                    <div class="timeline-image">
+                    <div class="timeline-image" data-gallery="images/gamejams/cat.jpg, images/gamejams/book.jpg, images/gamejams/pc.jpg, images/gamejams/food.jpg, images/gamejams/summoningcircle.jpg">
                         <img src="images/gamejams/cat.jpg" alt="The Cute Old One">
                         <div class="image-overlay">
                             <span>Game Jam Plus 2025</span>
@@ -621,6 +620,23 @@ I have various hobbies and interests, all of them very unique, such as gaming, t
         </div>
         <div class="popup-body video-popup-body">
             <div id="youtube-player"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Image Gallery Popup (Game Jams) -->
+<div id="galleryPopup" class="popup-modal">
+    <div class="popup-content gallery-popup-content">
+        <div class="popup-header">
+            <h3 id="galleryPopupTitle">Gallery</h3>
+            <span class="popup-close" onclick="closeGallery()">&times;</span>
+        </div>
+        <div class="popup-body gallery-popup-body">
+            <button class="gallery-arrow gallery-prev" onclick="stepGallery(-1)" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+            <img id="galleryImage" src="" alt="">
+            <video id="galleryVideo" controls playsinline></video>
+            <button class="gallery-arrow gallery-next" onclick="stepGallery(1)" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+            <div id="galleryCounter" class="gallery-counter"></div>
         </div>
     </div>
 </div>

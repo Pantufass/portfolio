@@ -459,3 +459,85 @@ function closeVideoPopup() {
 // Console greeting (for fun)
 console.log('%c👋 Welcome to Filipe Silveira\'s Game Design Portfolio!', 'font-size: 16px; color: #6c5ce7; font-weight: bold;');
 console.log('%c🎮 Explore my games and prototypes!', 'font-size: 14px; color: #00b894;');
+// Game Jam Image Gallery
+// Each .timeline-image opens a gallery. To show several images for a game, add
+// data-gallery="images/gamejams/a.png, images/gamejams/b.png" to its .timeline-image div.
+// Without it, the gallery shows just the card's own image.
+let galleryImages = [];
+let galleryIndex = 0;
+
+function openGallery(images, startIndex, title) {
+    galleryImages = images;
+    galleryIndex = startIndex;
+    document.getElementById('galleryPopupTitle').textContent = title || 'Gallery';
+    const multiple = images.length > 1;
+    document.querySelectorAll('.gallery-arrow').forEach(btn => btn.style.display = multiple ? 'flex' : 'none');
+    document.getElementById('galleryCounter').style.display = multiple ? 'block' : 'none';
+    showGalleryImage();
+    document.getElementById('galleryPopup').style.display = 'block';
+    document.body.style.overflow = 'hidden';
+}
+
+function showGalleryImage() {
+    const img = document.getElementById('galleryImage');
+    const video = document.getElementById('galleryVideo');
+    const src = galleryImages[galleryIndex];
+    const isVideo = /\.(mp4|webm|ogg|mov)$/i.test(src);
+    video.pause();
+    if (isVideo) {
+        img.style.display = 'none';
+        img.removeAttribute('src');
+        video.src = src;
+        video.style.display = 'block';
+        video.play().catch(() => {});
+    } else {
+        video.style.display = 'none';
+        video.removeAttribute('src');
+        video.load();
+        img.src = src;
+        img.style.display = 'block';
+        img.alt = document.getElementById('galleryPopupTitle').textContent + ' ' + (galleryIndex + 1);
+    }
+    document.getElementById('galleryCounter').textContent = (galleryIndex + 1) + ' / ' + galleryImages.length;
+}
+
+function stepGallery(direction) {
+    if (galleryImages.length < 2) return;
+    galleryIndex = (galleryIndex + direction + galleryImages.length) % galleryImages.length;
+    showGalleryImage();
+}
+
+function closeGallery() {
+    document.getElementById('galleryPopup').style.display = 'none';
+    const video = document.getElementById('galleryVideo');
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    document.body.style.overflow = 'auto';
+}
+
+document.querySelectorAll('.timeline-image').forEach(container => {
+    const ownImg = container.querySelector('img');
+    if (!ownImg) return;
+    container.classList.add('has-gallery');
+    container.addEventListener('click', () => {
+        const list = container.dataset.gallery
+            ? container.dataset.gallery.split(',').map(s => s.trim()).filter(Boolean)
+            : [ownImg.getAttribute('src')];
+        const start = Math.max(0, list.indexOf(ownImg.getAttribute('src')));
+        const card = container.closest('.timeline-card');
+        const titleEl = card && card.querySelector('.timeline-title');
+        openGallery(list, start, titleEl ? titleEl.textContent.trim() : ownImg.alt);
+    });
+});
+
+document.getElementById('galleryPopup').addEventListener('click', event => {
+    if (event.target.id === 'galleryPopup') closeGallery();
+});
+
+document.addEventListener('keydown', event => {
+    if (document.getElementById('galleryPopup').style.display !== 'block') return;
+    if (event.key === 'Escape') closeGallery();
+    else if (event.key === 'ArrowLeft') stepGallery(-1);
+    else if (event.key === 'ArrowRight') stepGallery(1);
+});

@@ -1255,3 +1255,24 @@ h1, h2, h3, h4, h5, h6 {
     .gallery-prev { left: 0.5rem; }
     .gallery-next { right: 0.5rem; }
 }
+
+/* Role badges: show my role(s) on each project */
+.role-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.7rem;
+}
+
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    box-shadow: 0 3px 10px rgba(108, 92, 231, 0.25);
+}
